@@ -2,7 +2,7 @@
 
 Evidence-first scientific poster and presentation agent skills. / 面向科学海报和学术汇报的模块化 Agent Skills。
 
-Version **0.2.2** · MIT · skills-only package, not a standalone rendering application.
+Version **0.2.3** · MIT · skills-only package, not a standalone rendering application.
 
 ## Workflow
 
@@ -33,11 +33,12 @@ Optional rendering preflight requires Python, Playwright, Chromium and PyMuPDF. 
 
 - [Getting started / 使用指南](GETTING_STARTED.md)
 - [Changelog](CHANGELOG.md)
+- [v0.2.3 release notes](docs/releases/v0.2.3.md)
 - [v0.2.2 release notes](docs/releases/v0.2.2.md)
 
 ## Validation and limitations
 
-The [regression specification](skills/poster-studio/references/regression.md) contains 54 criteria, not 54 independently passed tests. Actual source review, rendered visual inspection and rehearsal remain necessary. No private papers, submissions or original poster assets are included. Third-party references remain attributed.
+The [regression specification](skills/poster-studio/references/regression.md) contains 62 criteria, not 62 independently passed tests. Actual source review, rendered visual inspection and rehearsal remain necessary. No private papers, submissions or original poster assets are included. Third-party references remain attributed.
 
 ## License
 

@@ -13,3 +13,6 @@ description: "撰写或优化学术海报的英文正文、研究叙事、标题
 
 ## 全局信息所有权
 读取 ../poster-studio/references/information-redundancy.md。先按语义原子分配 primary_owner，再撰写各区；Methods 定义对象/工具/总样本，Results 报告结局及结果特异分母，Conclusion 综合而非复报结果清单。对标题、图注、take-home 与正文逐项去重；保留有独立功能的必要语境。输出冗余审查记录。
+
+## v0.2.3 rubric 文案核对
+有评分表则读 ../poster-studio/references/rubric-review.md，逐项落实书面语体、研究背景文献→缺口→目标、方法充分性、发现式标题与可核验结果、结论与证据对应。严格区分书面和口语；新增参考文献查原始来源并按指定格式链接正文引用；未修改海报时将相关缺口列待办。

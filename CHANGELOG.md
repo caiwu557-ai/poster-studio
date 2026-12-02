@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.3 — rubric-driven review
+
+- Preserve actual rubric wording, weights, and scope; map criteria to accountable artifacts and observed evidence.
+- Strengthen literature-to-gap bridge, study methods coverage, figure interpretation, and evidence-linked conclusions.
+- Separate talk and Q&A budgets; unobserved live performance remains untested.
+- Add R55–R62 acceptance criteria and a shared rubric audit contract. No claim of completed regression tests.
+
 ## 0.2.2 — first public source release
 
 The public edition contains ten agent skills, ten shared references, and the R01–R54 acceptance criteria. Earlier versions below describe development milestones, not historical public GitHub releases.

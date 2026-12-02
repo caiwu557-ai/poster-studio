@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "poster-studio-next",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Academic poster and oral presentation studio: evidence ledger, scientific narrative, art direction, composition, editable vector graphics, print preflight and critique.",
   "author": {
     "name": "Poster Studio"

@@ -26,3 +26,6 @@ BRIEF → EVIDENCE_LOCK → NARRATIVE_LOCK → DIRECTION → VISUAL_PLAN → LAY
 
 ## v0.2.2 口播质量门禁
 凡涉及演讲文案，读取 references/audience-opening.md；落实 first-substantive-sentence、audience knowledge、interpretive increment、caveat triage、opening/closing contract、实测校准。单纯改口播不强制重新渲染海报；锁定当前海报图号与原文事实。缺失/违反门禁回到 poster-talk / REVISE_TALK；必要科学边界优先。
+
+## v0.2.3 评分表优先关
+用户提供课程/会议 rubric 时读取 references/rubric-review.md，BRIEF 锁定实际要求、权重及独立汇报/问答时限；NARRATIVE_LOCK 前映射每个 criterion 到责任媒介，QA 回读实际文件并产出 rubric-audit.json 或等价矩阵。未解决的实质问题 REVISE_RUBRIC，转责任模块；部分修订不宣称全案达标。严格区分书面、口语、现场、问答和提交规范；不将未观察的现场表现判 PASS。
