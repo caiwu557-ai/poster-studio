@@ -29,6 +29,12 @@ Example: “Create an English A2 poster and a five-minute presentation from this
 
 Optional rendering preflight requires Python, Playwright, Chromium and PyMuPDF. It checks a limited technical subset, not scientific validity or independent visual approval. See the [render skill](skills/poster-render/SKILL.md) for requirements.
 
+## Getting started and version history
+
+- [Getting started / 使用指南](GETTING_STARTED.md)
+- [Changelog](CHANGELOG.md)
+- [v0.2.2 release notes](docs/releases/v0.2.2.md)
+
 ## Validation and limitations
 
 The [regression specification](skills/poster-studio/references/regression.md) contains 54 criteria, not 54 independently passed tests. Actual source review, rendered visual inspection and rehearsal remain necessary. No private papers, submissions or original poster assets are included. Third-party references remain attributed.
