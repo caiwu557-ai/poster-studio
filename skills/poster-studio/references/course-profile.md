@@ -1,0 +1,2 @@
+# Example academic poster profile (illustrative, not universal)
+Apply the venue rubric first. Example defaults: A2 (420 × 594 mm), orientation from brief, left-aligned text, title 36–40 pt bold, headings 28–32 pt, body 20–24 pt, graph labels 14–16 pt, adjusted for readability. Distinguish original authors from presenter; keep clear visual hierarchy, adequate gutters, finding-led titles, captions, references and concise limitations. Keep venue-specific materials outside this package.

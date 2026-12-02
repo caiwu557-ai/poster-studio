@@ -1,0 +1,24 @@
+{
+  "interface": {
+    "displayName": "Poster Studio Next",
+    "shortDescription": "Scientific poster & script",
+    "longDescription": "Create or critique research posters and timed academic presentation scripts from source papers, with evidence-locked narratives, editorial visual direction, measurable layout and independent review gates.",
+    "developerName": "Poster Studio",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": [
+      "从这篇论文制作学术海报和五分钟英文逐字稿。",
+      "审查这份 Poster 的科学内容、构图与口播。"
+    ]
+  },
+  "name": "poster-studio-next",
+  "version": "0.2.2",
+  "description": "Academic poster and oral presentation studio: evidence ledger, scientific narrative, art direction, composition, editable vector graphics, print preflight and critique.",
+  "author": {
+    "name": "Poster Studio"
+  },
+  "keywords": [],
+  "skills": "./skills",
+  "license": "MIT",
+  "repository": "https://github.com/caiwu557-ai/poster-studio"
+}
